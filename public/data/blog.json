@@ -1,0 +1,38 @@
+{
+ "posts": [
+  {
+   "id": "how-to-use-mock-tests",
+   "date": "2026-12-19",
+   "cat": "Preparation",
+   "title": {
+    "en": "How to use mock tests the right way",
+    "hi": "मॉक टेस्ट का सही उपयोग कैसे करें"
+   },
+   "excerpt": {
+    "en": "A simple routine to turn every mock test into a real improvement in your score.",
+    "hi": "हर मॉक टेस्ट को अपने स्कोर में असली सुधार में बदलने की एक सरल दिनचर्या।"
+   },
+   "body": {
+    "en": "Most aspirants take many tests but improve slowly, because they only look at the score. Use this routine instead.\n\n## Before the test\n\n- Finish at least one round of the syllabus first.\n- Sit in a quiet place and keep a timer, exactly as in the exam.\n\n## During the test\n\n- Attempt the questions you are sure about first, then come back to the rest.\n- Do not guess blindly where there is negative marking.\n\n## After the test\n\n- Read the explanation of every question, including the ones you got right.\n- Write down the topics where you lost marks and revise them the same day.\n- Retake the weak sections after a few days.\n\nTwo or three tests a week with proper review beats one test a day without it.",
+    "hi": "ज़्यादातर अभ्यर्थी बहुत टेस्ट देते हैं पर सुधार धीमा रहता है, क्योंकि वे सिर्फ स्कोर देखते हैं। इसके बजाय यह दिनचर्या अपनाइए।\n\n## टेस्ट से पहले\n\n- सिलेबस का कम से कम एक चक्र पूरा कर लें।\n- शांत जगह पर बैठें और परीक्षा की तरह टाइमर लगाएँ।\n\n## टेस्ट के दौरान\n\n- पहले वे प्रश्न करें जिनका उत्तर आपको पक्का पता है, फिर बाकी पर लौटें।\n- जहाँ नेगेटिव मार्किंग है, वहाँ आँख बंद करके अंदाज़ा न लगाएँ।\n\n## टेस्ट के बाद\n\n- हर प्रश्न की व्याख्या पढ़ें, सही किए हुए प्रश्नों की भी।\n- जिन टॉपिक में अंक कटे, उन्हें लिखें और उसी दिन दोहराएँ।\n- कुछ दिन बाद कमज़ोर सेक्शन दोबारा हल करें।\n\nठीक से समीक्षा के साथ सप्ताह में दो-तीन टेस्ट, बिना समीक्षा के रोज़ एक टेस्ट से बेहतर हैं।"
+   }
+  },
+  {
+   "id": "ssc-cgl-tier1-at-a-glance",
+   "date": "2026-12-18",
+   "cat": "SSC",
+   "title": {
+    "en": "SSC CGL Tier-I at a glance",
+    "hi": "एसएससी सीजीएल टियर-I एक नज़र में"
+   },
+   "excerpt": {
+    "en": "Sections, marks, time and negative marking of the Tier-I paper in one place.",
+    "hi": "टियर-I पेपर के सेक्शन, अंक, समय और नेगेटिव मार्किंग एक जगह।"
+   },
+   "body": {
+    "en": "The SSC CGL Tier-I paper is a computer-based test of 100 questions for 200 marks, to be solved in 60 minutes.\n\n## Sections\n\n- General Intelligence and Reasoning: 25 questions\n- General Awareness: 25 questions\n- Quantitative Aptitude: 25 questions\n- English Comprehension: 25 questions\n\nEvery question carries 2 marks and each wrong answer costs 0.5 marks.\n\n## Tip\n\nAt about 36 seconds per question, speed matters as much as accuracy. Practise with a timer, and always check the latest notification for any change in pattern.",
+    "hi": "एसएससी सीजीएल टियर-I एक कंप्यूटर आधारित परीक्षा है, जिसमें 200 अंकों के 100 प्रश्न 60 मिनट में हल करने होते हैं।\n\n## सेक्शन\n\n- सामान्य बुद्धिमत्ता एवं तर्कशक्ति: 25 प्रश्न\n- सामान्य जागरूकता: 25 प्रश्न\n- संख्यात्मक अभिक्षमता: 25 प्रश्न\n- अंग्रेज़ी बोधन: 25 प्रश्न\n\nहर प्रश्न 2 अंक का है और हर गलत उत्तर पर 0.5 अंक कटते हैं।\n\n## सुझाव\n\nलगभग 36 सेकंड प्रति प्रश्न के हिसाब से गति उतनी ही ज़रूरी है जितनी सटीकता। टाइमर के साथ अभ्यास करें, और पैटर्न में बदलाव के लिए हमेशा नवीनतम अधिसूचना देखें।"
+   }
+  }
+ ]
+}
