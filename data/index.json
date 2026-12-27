@@ -1,0 +1,84 @@
+{
+ "tests": [
+  {
+   "id": "ssc-cgl-2023-pyq-sample",
+   "file": "data/tests/ssc-cgl-2023-pyq-sample.json",
+   "title": {
+    "en": "SSC CGL 2023 Tier-1 PYQ (Sample)",
+    "hi": "SSC CGL 2023 टियर-1 PYQ (नमूना)"
+   },
+   "cat": "ssc",
+   "exam": "SSC CGL",
+   "type": "pyq",
+   "free": true,
+   "level": "Sample",
+   "year": "2023",
+   "neg": 0.5,
+   "questions": 20,
+   "minutes": 20,
+   "marks": 40,
+   "sections": 4,
+   "sectionwise": false
+  },
+  {
+   "id": "ssc-cgl-tier1-sample-01",
+   "file": "data/tests/ssc-cgl-tier1-sample-01.json",
+   "title": {
+    "en": "SSC CGL Tier-1 Style Mock Test 1",
+    "hi": "SSC CGL टियर-1 शैली मॉक टेस्ट 1"
+   },
+   "cat": "ssc",
+   "exam": "SSC CGL",
+   "type": "full",
+   "free": true,
+   "level": "Sample",
+   "year": "",
+   "neg": 0.5,
+   "questions": 20,
+   "minutes": 20,
+   "marks": 40,
+   "sections": 4,
+   "sectionwise": false
+  },
+  {
+   "id": "up-police-constable-sample-01",
+   "file": "data/tests/up-police-constable-sample-01.json",
+   "title": {
+    "en": "UP Police Constable Style Mock Test 1",
+    "hi": "यूपी पुलिस कांस्टेबल शैली मॉक टेस्ट 1"
+   },
+   "cat": "police",
+   "exam": "UP Police Constable",
+   "type": "sectional",
+   "free": true,
+   "level": "Sample",
+   "year": "",
+   "neg": 0.5,
+   "questions": 12,
+   "minutes": 12,
+   "marks": 24,
+   "sections": 4,
+   "sectionwise": true
+  },
+  {
+   "id": "upsc-prelims-gs1-sample-01",
+   "file": "data/tests/upsc-prelims-gs1-sample-01.json",
+   "title": {
+    "en": "UPSC Prelims GS Paper 1 Style Mock Test 1",
+    "hi": "UPSC प्रारंभिक GS पेपर 1 शैली मॉक टेस्ट 1"
+   },
+   "cat": "upsc",
+   "exam": "UPSC CSE Prelims",
+   "type": "full",
+   "free": true,
+   "level": "Sample",
+   "year": "",
+   "neg": 0.67,
+   "questions": 10,
+   "minutes": 12,
+   "marks": 20,
+   "sections": 1,
+   "sectionwise": false
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "categories": [
+  {
+   "id": "ssc",
+   "icon": "SSC",
+   "name": {
+    "en": "SSC",
+    "hi": "एसएससी"
+   },
+   "exams": "CGL · CHSL · MTS · GD · CPO · Stenographer · JE",
+   "desc": {
+    "en": "Staff Selection Commission exams",
+    "hi": "कर्मचारी चयन आयोग की परीक्षाएँ"
+   },
+   "color": "#1f4e9e"
+  },
+  {
+   "id": "upsc",
+   "icon": "UPSC",
+   "name": {
+    "en": "UPSC",
+    "hi": "यूपीएससी"
+   },
+   "exams": "CSE · CDS · NDA · CAPF · EPFO · ESE",
+   "desc": {
+    "en": "Union Public Service Commission exams",
+    "hi": "संघ लोक सेवा आयोग की परीक्षाएँ"
+   },
+   "color": "#7a1f2b"
+  },
+  {
+   "id": "banking",
+   "icon": "BANK",
+   "name": {
+    "en": "Banking",
+    "hi": "बैंकिंग"
+   },
+   "exams": "IBPS PO · IBPS Clerk · SBI PO · SBI Clerk · IBPS RRB · RBI Grade B · NABARD",
+   "desc": {
+    "en": "Bank and insurance recruitment exams",
+    "hi": "बैंक और बीमा भर्ती परीक्षाएँ"
+   },
+   "color": "#1f6b52"
+  },
+  {
+   "id": "railway",
+   "icon": "RRB",
+   "name": {
+    "en": "Railway",
+    "hi": "रेलवे"
+   },
+   "exams": "RRB NTPC · Group D · ALP · RRB JE · RPF",
+   "desc": {
+    "en": "Railway Recruitment Board exams",
+    "hi": "रेलवे भर्ती बोर्ड की परीक्षाएँ"
+   },
+   "color": "#a8571a"
+  },
+  {
+   "id": "police",
+   "icon": "POL",
+   "name": {
+    "en": "Police & Defence",
+    "hi": "पुलिस और रक्षा"
+   },
+   "exams": "UP Police · Delhi Police · Bihar Police · MP Police · Rajasthan Police · Agniveer",
+   "desc": {
+    "en": "State police and defence recruitment",
+    "hi": "राज्य पुलिस और रक्षा भर्ती"
+   },
+   "color": "#34425f"
+  },
+  {
+   "id": "state",
+   "icon": "PSC",
+   "name": {
+    "en": "State PSC",
+    "hi": "राज्य लोक सेवा आयोग"
+   },
+   "exams": "UPPSC · UPSSSC PET · BPSC · MPPSC · RPSC · HPSC · UKPSC · JPSC",
+   "desc": {
+    "en": "State Public Service Commission exams",
+    "hi": "राज्य लोक सेवा आयोग की परीक्षाएँ"
+   },
+   "color": "#6b3fa0"
+  },
+  {
+   "id": "teaching",
+   "icon": "TET",
+   "name": {
+    "en": "Teaching",
+    "hi": "शिक्षण"
+   },
+   "exams": "CTET · UPTET · REET · Super TET · KVS · NVS · DSSSB",
+   "desc": {
+    "en": "Teacher eligibility and recruitment",
+    "hi": "शिक्षक पात्रता और भर्ती"
+   },
+   "color": "#b23a63"
+  },
+  {
+   "id": "other",
+   "icon": "GS",
+   "name": {
+    "en": "GS & Other Exams",
+    "hi": "सामान्य अध्ययन और अन्य"
+   },
+   "exams": "LIC AAO · Army Agniveer · Navy · Air Force · GK · Others",
+   "desc": {
+    "en": "Subject-wise and other government exams",
+    "hi": "विषयवार और अन्य सरकारी परीक्षाएँ"
+   },
+   "color": "#4d5560"
+  }
+ ]
+}

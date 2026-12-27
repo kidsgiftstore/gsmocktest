@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GS Mock Test - Free mock tests for Indian government exams</title>
+<meta name="description" content="Free mock tests for SSC, UPSC, Banking, Railway, Police and State PSC exams. Real CBT-style test screen with question palette, negative marking, section timers and full solutions. Hindi and English.">
+<meta name="theme-color" content="#0d0f14">
+<meta property="og:title" content="GS Mock Test - Free mock tests for Indian government exams">
+<meta property="og:description" content="Practise on a real CBT-style test screen. Hindi and English, with full solutions.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/hero.css">
+<link rel="stylesheet" href="assets/css/home.css">
+<link rel="stylesheet" href="assets/css/paper.css">
+</head>
+<body>
+<header class="site-header" id="site-header"></header>
+<main id="main">
+  <h1 class="sr-only" data-i18n="hero_h1"></h1>
+  <section class="hx-track" id="hxTrack" aria-label="Exams">
+    <div class="hx-stage" id="hxStage">
+      <p class="hx-tag" data-i18n="hx_tag"></p>
+      <div class="hx-info" id="hxInfo" aria-live="polite">
+        <h2 class="hx-name" id="hxName"></h2>
+        <p class="hx-sub" id="hxSub"></p>
+        <button class="hx-open" id="hxOpen" type="button" data-i18n="hx_start"></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ca-sec" id="ca">
+    <div class="wrap">
+      <div class="sec-head row"><div><h2 data-i18n="ca_h"></h2><p data-i18n="ca_p"></p></div><a href="current-affairs.html" data-i18n="ca_all"></a></div>
+      <div class="ca-stage" id="caStage"></div>
+    </div>
+  </section>
+
+  <section class="section" id="exams">
+    <div class="wrap">
+      <div class="sec-head"><h2 data-i18n="exams_h"></h2><p data-i18n="exams_p"></p></div>
+      <p class="notice" id="loadErr" hidden></p>
+      <ul class="index" id="examIndex"></ul>
+    </div>
+  </section>
+
+  <section class="section" id="mock">
+    <div class="wrap">
+      <div class="sec-head row"><div><h2 data-i18n="cards_h"></h2><p data-i18n="cards_p"></p></div><a href="tests.html" data-i18n="view_all"></a></div>
+      <div class="cards" id="cards"></div>
+    </div>
+  </section>
+
+  <section class="section tint" id="pyq" hidden>
+    <div class="wrap">
+      <div class="sec-head row"><div><h2 data-i18n="pyq_h"></h2><p data-i18n="pyq_p"></p></div><a href="tests.html?type=pyq" data-i18n="view_all"></a></div>
+      <div class="cards" id="pyqCards"></div>
+    </div>
+  </section>
+
+  <section class="section" id="blogSec">
+    <div class="wrap">
+      <div class="sec-head row"><div><h2 data-i18n="blog_h"></h2><p data-i18n="blog_p"></p></div><a href="blog.html" data-i18n="blog_all"></a></div>
+      <div class="blog-grid" id="blogGrid"></div>
+    </div>
+  </section>
+
+  <section class="section tint">
+    <div class="wrap">
+      <div class="sec-head"><h2 data-i18n="how_h"></h2></div>
+      <ol class="steps">
+        <li><h3 data-i18n="how1_h"></h3><p data-i18n="how1_p"></p></li>
+        <li><h3 data-i18n="how2_h"></h3><p data-i18n="how2_p"></p></li>
+        <li><h3 data-i18n="how3_h"></h3><p data-i18n="how3_p"></p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section tint">
+    <div class="wrap">
+      <div class="sec-head"><h2 data-i18n="feat_h"></h2></div>
+      <dl class="feats">
+        <div><dt data-i18n="f1_h"></dt><dd data-i18n="f1_p"></dd></div>
+        <div><dt data-i18n="f2_h"></dt><dd data-i18n="f2_p"></dd></div>
+        <div><dt data-i18n="f3_h"></dt><dd data-i18n="f3_p"></dd></div>
+        <div><dt data-i18n="f4_h"></dt><dd data-i18n="f4_p"></dd></div>
+        <div><dt data-i18n="f5_h"></dt><dd data-i18n="f5_p"></dd></div>
+        <div><dt data-i18n="f6_h"></dt><dd data-i18n="f6_p"></dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<dialog id="hxDlg" aria-labelledby="hxName2">
+  <div id="hxView"><img id="hxBig" alt=""><div id="hxThumbs"></div></div>
+  <aside>
+    <button id="hxClose" type="button"></button>
+    <h2 id="hxName2"></h2>
+    <p id="hxSub2"></p>
+    <p id="hxDesc"></p>
+    <details><summary id="hxHowT"></summary><ul id="hxHow"></ul></details>
+    <p class="hx-lbl" id="hxChoose"></p>
+    <div id="hxTests"></div>
+    <button id="hxGo" type="button" disabled></button>
+  </aside>
+</dialog>
+<noscript><p style="padding:20px;text-align:center">Please turn on JavaScript to use GS Mock Test.</p></noscript>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/cards.js"></script>
+<script src="assets/js/paper.js"></script>
+<script src="assets/js/home.js"></script>
+<script src="assets/js/hero.js"></script>
+</body>
+</html>
